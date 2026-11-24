@@ -1,0 +1,35 @@
+# Python 3.14
+# Versions minimales offrant des wheels compatibles Python 3.14
+
+# --- Calcul numérique & données ---
+numpy>=2.3.3
+pandas>=2.3.3
+scipy>=1.16.2
+pyarrow>=22.0.0
+
+# --- Machine learning classique ---
+scikit-learn>=1.7.2
+networkx>=3.5
+
+# --- Traitement du langage / recherche ---
+nltk>=3.9.2
+rank-bm25>=0.2.2
+rapidfuzz>=3.14.1
+unidecode>=1.4.0
+sentence-transformers>=5.1.2  # installe torch
+
+# --- Visualisation ---
+matplotlib>=3.10.7
+seaborn>=0.13.2
+
+# --- Collecte de données ---
+requests>=2.32.5
+beautifulsoup4>=4.14.2
+
+# --- Utilitaires ---
+tqdm>=4.67.1
+python-dotenv>=1.1.1
+
+# --- Notebooks ---
+jupyterlab>=4.4.9
+ipykernel>=7.0.1

@@ -77,3 +77,9 @@ Pour le graphe, les requêtes sont retirées des voisins : sinon on utiliserait 
 | `submission_year.csv` | + pénalité sur l'année | **0,9857** |
 
 Les scores Kaggle suivent ceux obtenus sur `valid.tsv` : chaque étape améliore le résultat, et c'est la pénalité sur l'année qui apporte le plus.
+
+## Contributeurs
+
+- Anas Tber ([anastber](https://github.com/anastber)) : [anas.tber@etu.ec-lyon.fr](mailto:anas.tber@etu.ec-lyon.fr)
+- Ayman Rachidi ([AYR12](https://github.com/AYR12)) : [ayman.rachidi@etu.ec-lyon.fr](mailto:ayman.rachidi@etu.ec-lyon.fr)
+- Yannick Xu ([yangerr2](https://github.com/yangerr2)) : [yannick.xu@etu.ec-lyon.fr](mailto:yannick.xu@etu.ec-lyon.fr)

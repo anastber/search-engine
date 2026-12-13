@@ -32,7 +32,7 @@ La métrique officielle de la compétition est l'**AUC-ROC** : la probabilité q
 
 Dans le notebook, on classe les candidats de chaque requête, puis on fait la moyenne sur toutes les requêtes de :
 
-- **Précision@5** : la part de vrais articles cités parmi les 5 premiers. 1 = parfait, environ 0,16 = au hasard (il y a en moyenne 3,45 articles cités parmi 21 candidats).
+- **Précision@5** : la part de vrais articles cités parmi les 5 premiers. 1 = parfait, environ 0,16 = au hasard (il y a en moyenne 4,93 articles cités parmi 30 candidats).
 - **AUC** : l'AUC calculée requête par requête.
 
 ## Approches testées

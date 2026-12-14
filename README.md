@@ -56,14 +56,14 @@ Résultats sur `valid.tsv` :
 | Titre + moyenne des voisins (alpha = 0,2) | 0,853 | 0,976 |
 | Mélange titre / titre + résumé + voisins | 0,859 | 0,977 |
 | **Année de publication** | | |
-| Précédent + pénalité si le candidat est plus récent que la requête | **0,893** | **0,985** |
+| Précédent + pénalité si le candidat est plus récent que la requête | 0,893 | 0,985 |
 | **Autre encodeur : SPECTER** | | |
 | Titre | 0,751 | 0,945 |
 | Titre + résumé | 0,799 | 0,962 |
 | Mélange + graphe + année | 0,875 | 0,981 |
-| Moyenne des scores MiniLM et SPECTER | 0,897 | 0,986 |
+| **Moyenne des scores MiniLM et SPECTER** | **0,897** | **0,986** |
 
-SPECTER n'est pas gardé : seul, il fait moins bien que MiniLM, et la moyenne des deux modèles gagne trop peu pour justifier un second modèle et 20 minutes d'encodage.
+Seul, SPECTER fait moins bien que MiniLM. La moyenne des scores des deux modèles donne en revanche notre meilleur résultat, et c'est elle que nous gardons pour la soumission finale. Le gain reste marginal par rapport à MiniLM seul, alors qu'il demande un second modèle et environ 20 minutes d'encodage en plus.
 
 Pour le graphe, les requêtes sont retirées des voisins : sinon on utiliserait directement les liens entre une requête et ses réponses.
 
@@ -74,9 +74,10 @@ Pour le graphe, les requêtes sont retirées des voisins : sinon on utiliserait 
 | `submission.csv` | MiniLM, titre | 0,9614 |
 | `submission_graph.csv` | + voisins dans le graphe (alpha = 0,2) | 0,9772 |
 | `submission_mix.csv` | + mélange titre / titre + résumé | 0,9776 |
-| `submission_year.csv` | + pénalité sur l'année | **0,9857** |
+| `submission_year.csv` | + pénalité sur l'année | 0,9857 |
+| `submission_specter.csv` | + moyenne avec les scores SPECTER (finale) | **0,9876** |
 
-Les scores Kaggle suivent ceux obtenus sur `valid.tsv` : chaque étape améliore le résultat, et c'est la pénalité sur l'année qui apporte le plus.
+Les scores Kaggle suivent ceux obtenus sur `valid.tsv` : chaque étape améliore le résultat, et c'est la pénalité sur l'année qui apporte le plus. La soumission finale est `submission_specter.csv` ; elle ne gagne que 0,002 sur `submission_year.csv`, un gain marginal.
 
 ## Contributeurs
 
